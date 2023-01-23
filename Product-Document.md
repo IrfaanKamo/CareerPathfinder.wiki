@@ -9,6 +9,7 @@ The website colour scheme comprises of the following colours:
 * Green
 * Light Grey
 * White
+
 The colours were chosen based on the psychological reactions to the various colours. Green is very refreshing and relaxing, leaving users with feeling balanced and inspired. It represents balance and harmony in a design. Green in general is associated with optimism and hope. This fits in perfectly with the target market of the website, being them as students their main need is optimism and hope that they can choose the right career and have a successful future.
 
 ## Font
